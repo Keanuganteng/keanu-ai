@@ -1,10 +1,14 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>KEANU AI</title>
-</head>
-<body>
-    <h1>KEANU AI</h1>
-    <p>Halo, aku KEANU AI 😭</p>
-</body>
-</html>
+<script>
+function jawab(){
+ let text=document.getElementById("pesan").value;
+
+ try{
+   let hasil=eval(text);
+   document.getElementById("hasil").innerHTML=
+   "KEANU AI: " + hasil;
+ }catch{
+   document.getElementById("hasil").innerHTML=
+   "KEANU AI: Aku tidak mengerti";
+ }
+}
+</script>
